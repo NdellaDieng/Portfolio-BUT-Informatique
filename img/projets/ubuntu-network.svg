@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc">
+<title id="title">Architecture réseau Ubuntu</title><desc id="desc">DNS · DHCP · serveurs web</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8f5fa"/><stop offset="1" stop-color="#e9e0f0"/></linearGradient></defs>
+<rect width="1200" height="650" fill="url(#bg)"/><circle cx="1050" cy="90" r="180" fill="#fff" opacity=".42"/><circle cx="150" cy="560" r="220" fill="#fff" opacity=".38"/>
+<g opacity=".95"><g fill="#fff" stroke="#6f4a8e" stroke-width="8"><rect x="210" y="180" width="190" height="115" rx="16"/><rect x="505" y="180" width="190" height="115" rx="16"/><rect x="800" y="180" width="190" height="115" rx="16"/><rect x="505" y="390" width="190" height="115" rx="16"/></g><g fill="#8c6aaa"><circle cx="250" cy="220" r="9"/><circle cx="280" cy="220" r="9"/><circle cx="545" cy="220" r="9"/><circle cx="575" cy="220" r="9"/><circle cx="840" cy="220" r="9"/><circle cx="870" cy="220" r="9"/></g><path d="M305 295v45h390v50M600 295v95M895 295v45H600" fill="none" stroke="#8c6aaa" stroke-width="9" stroke-linecap="round"/></g>
+<path d="M80 565h1040" stroke="#d9cbe4" stroke-width="2"/><text x="600" y="610" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#58366f">Architecture réseau Ubuntu</text>
+</svg>
