@@ -14,6 +14,9 @@
     .project-card h2 { color:#145b78; font-size:1.35rem; }
     .tag { display:inline-block; background:#e8f2f7; color:#145b78; padding:.25rem .6rem; border-radius:20px; font-size:.82rem; margin:.15rem; }
     .muted-note { font-size:.92rem; color:#65727c; }
+    pre { background:#102a43; color:#e7f3fa; padding:1rem; border-radius:9px; overflow-x:auto; }
+    code { color:inherit; }
+    .step-title { font-size:1rem; font-weight:700; color:#145b78; }
   </style>
 </head>
 <body>
@@ -40,14 +43,21 @@
         <div class="card-body p-4">
           <span class="tag">Projet personnel</span><span class="tag">Supervision sécurité</span>
           <h2 class="mt-3"><i class="bi bi-shield-check me-2"></i>Laboratoire Wazuh</h2>
-          <p>Mise en place d’un environnement de découverte de la supervision de sécurité avec Wazuh.</p>
+          <p>Mise en place d’un environnement personnel de découverte de la supervision de sécurité avec Wazuh.</p>
           <ul>
-            <li>Installation de Wazuh Manager et du Dashboard sur un poste Ubuntu.</li>
+            <li>Installation de Wazuh Manager et du Dashboard sur un ordinateur principal sous Ubuntu.</li>
             <li>Installation de l’agent Wazuh sur un second ordinateur Lenovo sous Windows.</li>
-            <li>Connexion de l’agent au serveur et vérification de sa présence dans le Dashboard.</li>
-            <li>Exploration des recommandations de configuration de sécurité et de durcissement proposées par l’outil.</li>
+            <li>Connexion de l’agent Windows au serveur et vérification de sa présence dans le Dashboard.</li>
+            <li>Première exploration des recommandations de configuration de sécurité et de durcissement proposées par l’outil.</li>
           </ul>
-          <p class="muted-note mb-0">Ce laboratoire constitue une première prise en main de Wazuh. Il ne s’agit pas d’une expérience avancée d’administration d’un SIEM.</p>
+          <hr>
+          <p class="step-title mb-2">Étape documentée : lancement de l’installation sur Ubuntu</p>
+          <p>La capture de terminal montre la préparation du répertoire de travail, le téléchargement du script d’installation Wazuh 4.14 et le lancement de l’assistant avec les droits administrateur. L’assistant indique la version 4.14.11, vérifie les prérequis matériels et annonce l’utilisation du port 443 pour l’interface web.</p>
+          <pre><code>mkdir -p ~/wazuh-installation
+cd ~/wazuh-installation
+curl -sO https://packages.wazuh.com/4.14/wazuh-install.sh
+sudo bash ./wazuh-install.sh -a</code></pre>
+          <p class="muted-note mb-0">Cette capture illustre le début de la procédure d’installation. Les autres captures (Dashboard et agent Windows connecté) pourront être ajoutées pour compléter le compte rendu visuel. Ce laboratoire constitue une première prise en main de Wazuh, et non une expérience avancée d’administration d’un SIEM.</p>
         </div>
       </article>
     </div>
