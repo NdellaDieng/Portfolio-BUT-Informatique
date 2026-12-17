@@ -338,3 +338,37 @@ footer strong {
     color: white;
     transition: 0.4s;
 }
+
+/* ========================================================= */
+/* 9. HARMONISATION DE LA PALETTE SUR LA PAGE D'ACCUEIL      */
+/* ========================================================= */
+:root {
+    --bs-primary: #6f4a8e;
+    --bs-primary-rgb: 111, 74, 142;
+    --bs-link-color: #6f4a8e;
+    --bs-link-hover-color: #58366f;
+}
+.text-primary,
+.w-ctegory.text-primary,
+i.text-primary {
+    color: #6f4a8e !important;
+}
+.btn-primary,
+.bg-primary,
+.badge.bg-primary {
+    background-color: #6f4a8e !important;
+    border-color: #6f4a8e !important;
+}
+.btn-outline-primary {
+    color: #6f4a8e !important;
+    border-color: #6f4a8e !important;
+}
+.btn-outline-primary:hover {
+    color: #fff !important;
+    background-color: #6f4a8e !important;
+}
+.navbar .nav-link:hover,
+.navbar .nav-link.active,
+a:hover {
+    color: #58366f;
+}
