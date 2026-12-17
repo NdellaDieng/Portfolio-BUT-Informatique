@@ -3,10 +3,10 @@
 /* ========================================================= */
 
 :root {
-    /* Retour au Bleu Professionnel */
-    --primary-color: #007bff; 
-    --bs-primary: #007bff;
-    --bs-primary-rgb: 13, 110, 253; 
+    /* Palette violet prune sobre */
+    --primary-color: #6f4a8e;
+    --bs-primary: #6f4a8e;
+    --bs-primary-rgb: 111, 74, 142; 
     
     --secondary-color: #6c757d; 
     --background-dark: #212529; 
@@ -30,7 +30,7 @@ a {
 }
 
 a:hover {
-    color: #0056b3;
+    color: #58366f;
 }
 
 /* Titres */
@@ -46,7 +46,7 @@ h1, h2, h3, h4, h5, h6, .title-a, .s-title {
     padding-top: 4rem;
 }
 
-/* Ligne de séparation des titres (Bleu) */
+/* Ligne de séparation des titres */
 .line-mf {
     width: 40px;
     height: 5px;
@@ -54,9 +54,9 @@ h1, h2, h3, h4, h5, h6, .title-a, .s-title {
     margin: 0 auto;
 }
 
-/* Boutons avec dégradé bleu */
+/* Boutons avec dégradé violet */
 .btn-grad {
-    background: linear-gradient(45deg, #007bff, #00c6ff);
+    background: linear-gradient(45deg, #6f4a8e, #a58ac2);
     color: var(--text-light);
     border: none;
     padding: 10px 25px;
